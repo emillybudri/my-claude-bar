@@ -9,7 +9,7 @@ namespace {
 
 constexpr wchar_t kHost[] = L"api.anthropic.com";
 constexpr wchar_t kPath[] = L"/api/oauth/usage";
-constexpr wchar_t kUserAgent[] = L"ClaudeBar-Windows/1.1.0";
+constexpr wchar_t kUserAgent[] = L"ClaudeBar-Windows/1.2.0";
 
 bool ReadFileBytes(const std::wstring& path, std::string& out) {
     HANDLE h = CreateFileW(path.c_str(), GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE, nullptr,

@@ -6,6 +6,8 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-03
+
 ### Changed
 - Windows: the tray icon shows the session usage as a ring around the Claude starburst
   that fills up clockwise, instead of a bare number. Hover over it for the exact percentage.
@@ -38,6 +40,7 @@ and the project uses [Semantic Versioning](https://semver.org/).
 - Auto-refresh every 2 minutes, manual refresh with ⌘R.
 - Launch at login.
 
-[Unreleased]: https://github.com/emillybudri/my-claude-bar/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/emillybudri/my-claude-bar/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/emillybudri/my-claude-bar/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/emillybudri/my-claude-bar/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/emillybudri/my-claude-bar/releases/tag/v1.0.0
