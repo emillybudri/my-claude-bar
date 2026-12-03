@@ -6,6 +6,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- Windows: the tray icon shows the session usage as a ring around the Claude starburst
+  that fills up clockwise, instead of a bare number. Hover over it for the exact percentage.
+
 ## [1.1.0] - 2026-12-03
 
 ### Added
