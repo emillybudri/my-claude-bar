@@ -1,4 +1,4 @@
-// ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/MichelleBudri/my-claude-bar
+// ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/emillybudri/my-claude-bar
 #include "app.h"
 
 #include <objbase.h>
@@ -12,7 +12,7 @@ constexpr wchar_t kWindowClass[] = L"ClaudeBarWindows";
 constexpr wchar_t kMutexName[] = L"Local\\ClaudeBarWindows";
 constexpr wchar_t kRunKey[] = L"Software\\Microsoft\\Windows\\CurrentVersion\\Run";
 constexpr wchar_t kRunValue[] = L"ClaudeBar";
-constexpr wchar_t kProjectUrl[] = L"https://github.com/MichelleBudri/my-claude-bar";
+constexpr wchar_t kProjectUrl[] = L"https://github.com/emillybudri/my-claude-bar";
 
 constexpr UINT kMsgTray = WM_APP + 1;
 constexpr UINT kMsgResult = WM_APP + 2;

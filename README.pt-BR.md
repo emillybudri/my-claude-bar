@@ -7,8 +7,8 @@
 **Seu uso do Claude, a um olhar de distância.**<br>
 Um app nativo e leve para a barra de menus do macOS e a bandeja do Windows que mostra quanto do seu plano Claude você já usou.
 
-[![Build](https://img.shields.io/github/actions/workflow/status/MichelleBudri/my-claude-bar/build.yml?branch=main&style=for-the-badge&logo=github&label=build)](https://github.com/MichelleBudri/my-claude-bar/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/MichelleBudri/my-claude-bar?style=for-the-badge&color=D97757)](https://github.com/MichelleBudri/my-claude-bar/releases/latest)
+[![Build](https://img.shields.io/github/actions/workflow/status/emillybudri/my-claude-bar/build.yml?branch=main&style=for-the-badge&logo=github&label=build)](https://github.com/emillybudri/my-claude-bar/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/emillybudri/my-claude-bar?style=for-the-badge&color=D97757)](https://github.com/emillybudri/my-claude-bar/releases/latest)
 [![macOS 13+](https://img.shields.io/badge/macOS-13%2B-1C1C1E?style=for-the-badge&logo=apple&logoColor=white)](#instalacao)
 [![Windows 10+](https://img.shields.io/badge/Windows-10%2B-0078D4?style=for-the-badge&logo=windows&logoColor=white)](#windows)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?style=for-the-badge&logo=swift&logoColor=white)](Package.swift)
@@ -85,7 +85,7 @@ Swift e SwiftUI puros no macOS, um único executável de 340 KB no Windows. Sem 
 > **Requisitos:** macOS 13 (Ventura) ou superior · Xcode ou Command Line Tools (Swift 5.9+) · [Claude Code](https://claude.com/claude-code) instalado e com login feito
 
 ```bash
-git clone https://github.com/MichelleBudri/my-claude-bar.git
+git clone https://github.com/emillybudri/my-claude-bar.git
 cd my-claude-bar
 make install
 ```
@@ -113,7 +113,7 @@ O comando compila o `ClaudeBar.app`, copia para `/Applications` e abre o app. Pa
 > [!NOTE]
 > **Requisitos:** Windows 10 ou 11, 64 bits · [Claude Code](https://claude.com/claude-code) instalado e com login feito
 
-1. Baixe o `ClaudeBar.exe` na [versão mais recente](https://github.com/MichelleBudri/my-claude-bar/releases/latest) e coloque em qualquer pasta (por exemplo `%LOCALAPPDATA%\Programs\ClaudeBar`).
+1. Baixe o `ClaudeBar.exe` na [versão mais recente](https://github.com/emillybudri/my-claude-bar/releases/latest) e coloque em qualquer pasta (por exemplo `%LOCALAPPDATA%\Programs\ClaudeBar`).
 2. Abra. A porcentagem da sessão aparece na bandeja do sistema, perto do relógio. Se não aparecer, clique na setinha <kbd>^</kbd> e arraste o ícone para a barra de tarefas.
 3. Clique no ícone para ver o menu. Ative **Iniciar com o Windows** para ele abrir sozinho.
 

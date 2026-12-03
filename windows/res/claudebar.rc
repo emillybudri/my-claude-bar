@@ -13,7 +13,7 @@ BEGIN
     BEGIN
         BLOCK "040904B0"
         BEGIN
-            VALUE "Comments", "https://github.com/MichelleBudri/my-claude-bar"
+            VALUE "Comments", "https://github.com/emillybudri/my-claude-bar"
             VALUE "CompanyName", "Emilly Budri"
             VALUE "FileDescription", "ClaudeBar"
             VALUE "FileVersion", "1.1.0"

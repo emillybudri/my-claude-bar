@@ -1,4 +1,4 @@
-// ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/MichelleBudri/my-claude-bar
+// ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/emillybudri/my-claude-bar
 #pragma once
 
 #ifndef UNICODE

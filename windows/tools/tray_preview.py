@@ -1,4 +1,4 @@
-# ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/MichelleBudri/my-claude-bar
+# ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/emillybudri/my-claude-bar
 """Builds assets/windows-tray.png for the README from the icons the app really draws.
 
     windows\\dist\\ClaudeBar.exe --icons icons

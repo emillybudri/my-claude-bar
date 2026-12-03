@@ -1,5 +1,5 @@
 @echo off
-rem ClaudeBar for Windows - (c) 2026 Emilly Budri - MIT License - https://github.com/MichelleBudri/my-claude-bar
+rem ClaudeBar for Windows - (c) 2026 Emilly Budri - MIT License - https://github.com/emillybudri/my-claude-bar
 setlocal
 cd /d "%~dp0"
 if not exist dist mkdir dist

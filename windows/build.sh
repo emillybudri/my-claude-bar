@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/MichelleBudri/my-claude-bar
+# ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/emillybudri/my-claude-bar
 set -eu
 cd "$(dirname "$0")"
 mkdir -p dist

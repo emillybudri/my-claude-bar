@@ -1,4 +1,4 @@
-# ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/MichelleBudri/my-claude-bar
+# ClaudeBar for Windows · (c) 2026 Emilly Budri · MIT License · https://github.com/emillybudri/my-claude-bar
 """Draws the app icon (windows/res/claudebar.ico) with the starburst used by the macOS app.
 
     python windows/tools/make_icon.py

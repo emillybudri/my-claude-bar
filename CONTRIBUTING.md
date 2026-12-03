@@ -80,4 +80,4 @@ Add a line to [CHANGELOG.md](CHANGELOG.md) under *Unreleased* for anything users
 
 Be kind, assume good intent, and keep feedback about the work. Report problems to the
 maintainer through a private GitHub message or a
-[security advisory](https://github.com/MichelleBudri/my-claude-bar/security/advisories/new).
+[security advisory](https://github.com/emillybudri/my-claude-bar/security/advisories/new).

@@ -6,6 +6,8 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-03
+
 ### Added
 - Windows version: the session percentage in the system tray, drawn to match the
   taskbar (light or dark) and turning yellow above 50% and red above 80%.
@@ -31,3 +33,7 @@ and the project uses [Semantic Versioning](https://semver.org/).
 - Yellow above 50% and red above 80%.
 - Auto-refresh every 2 minutes, manual refresh with ⌘R.
 - Launch at login.
+
+[Unreleased]: https://github.com/emillybudri/my-claude-bar/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/emillybudri/my-claude-bar/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/emillybudri/my-claude-bar/releases/tag/v1.0.0
